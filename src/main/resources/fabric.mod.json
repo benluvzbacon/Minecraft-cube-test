@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cubicearth",
+  "version": "${version}",
+  "name": "Cubic Earth",
+  "description": "Turns the Overworld into a finite cube-shaped planet with five selectable sizes, six enforced faces and edge warnings.",
+  "authors": [
+    "benluvzbacon"
+  ],
+  "contact": {
+    "sources": "https://github.com/benluvzbacon/Minecraft-cube-test"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cubicearth.CubicEarth"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
